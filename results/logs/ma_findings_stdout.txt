@@ -1,0 +1,228 @@
+table id key: map_sid | table samples: 1884129
+  rarefied 0/1884129
+  rarefied 200000/1884129
+  rarefied 400000/1884129
+  rarefied 600000/1884129
+  rarefied 800000/1884129
+  rarefied 1000000/1884129
+  rarefied 1200000/1884129
+  rarefied 1400000/1884129
+  rarefied 1600000/1884129
+  rarefied 1800000/1884129
+loaded 1884129 samples with richness
+F1 done
+F2 done
+{
+ "F1": {
+  "data": {
+   "n": 43890,
+   "projects": 571,
+   "countries": 82,
+   "top_country_share": 0.39306698002350177,
+   "top3_share": 0.5693034932165367,
+   "top_countries": {
+    "United States of America": 14718,
+    "ocean": 4353,
+    "Canada": 2246,
+    "Germany": 1783,
+    "China": 1523,
+    "Switzerland": 1263
+   }
+  },
+  "S": {
+   "S0": {
+    "ub_peak": 6.419981900757645,
+    "ub_width": 10.244819373758064,
+    "mean_peak": 6.902979855965625,
+    "mean_curvature": -2.416212787496736
+   },
+   "S1": {
+    "ub_peak": 6.25543138828451,
+    "ub_width": 11.36857181751021,
+    "mean_peak": 6.626079809676662,
+    "mean_curvature": -1.4562051479352256
+   },
+   "S2": {
+    "ub_peak": 6.75525255080693,
+    "ub_width": 4.768415103860323,
+    "mean_peak": 6.586704484793875,
+    "mean_curvature": -1.851407086282709
+   },
+   "S3": {
+    "ub_peak": 7.196031758400825,
+    "ub_width": 8.613014181762292,
+    "mean_peak": 6.361819940308366,
+    "mean_curvature": -1.0855028424958348
+   }
+  },
+  "decisions": {
+   "S1": {
+    "claim_peak_shift": -0.16455051247313524,
+    "claim_changed": false,
+    "mean_peak_shift": -0.27690004628896236,
+    "curvature_change_pct": 39.731916184257315,
+    "curvature_ci_includes_zero": false,
+    "average_changed": false
+   },
+   "S2": {
+    "claim_peak_shift": 0.335270650049285,
+    "claim_changed": false,
+    "mean_peak_shift": -0.3162753711717494,
+    "curvature_change_pct": 23.375660626280418,
+    "curvature_ci_includes_zero": false,
+    "average_changed": false
+   },
+   "S3": {
+    "claim_peak_shift": 0.77604985764318,
+    "claim_changed": true,
+    "mean_peak_shift": -0.5411599156572588,
+    "curvature_change_pct": 55.074203393301055,
+    "curvature_ci_includes_zero": false,
+    "average_changed": true
+   }
+  },
+  "transfer_fail": [
+   1,
+   25
+  ]
+ },
+ "F2": {
+  "data": {
+   "n": 54021,
+   "projects": 778,
+   "countries": 80,
+   "top_country_share": 0.31401908701988623,
+   "top3_share": 0.658220111889427,
+   "top_countries": {
+    "United States of America": 13359,
+    "ocean": 12741,
+    "Germany": 1902,
+    "China": 1187,
+    "Brazil": 1066,
+    "New Zealand": 1020
+   }
+  },
+  "S": {
+   "S0": {
+    "ub_peak": 28.854286716242928,
+    "ub_width": 290.07489334968443,
+    "mean_peak": 167.59649749863263,
+    "mean_curvature": 0.0007771923211676302
+   },
+   "S1": {
+    "ub_peak": 16.79023762125038,
+    "ub_width": 270.2676422283081,
+    "mean_peak": 568.1620139943528,
+    "mean_curvature": 0.0002344243623769171
+   },
+   "S2": {
+    "ub_peak": 13.675750658214309,
+    "ub_width": 358.7475960934427,
+    "mean_peak": -16.834220546201976,
+    "mean_curvature": -0.004419820116545514
+   },
+   "S3": {
+    "ub_peak": 18.252753607076738,
+    "ub_width": 112.86666149768521,
+    "mean_peak": 26.14320609302575,
+    "mean_curvature": -0.010928091201396817
+   }
+  },
+  "decisions": {
+   "S1": {
+    "claim_peak_shift": -12.064049094992548,
+    "claim_changed": true,
+    "mean_peak_shift": 400.5655164957202,
+    "curvature_change_pct": -69.83702025970547,
+    "curvature_ci_includes_zero": true,
+    "average_changed": true
+   },
+   "S2": {
+    "claim_peak_shift": -15.17853605802862,
+    "claim_changed": true,
+    "mean_peak_shift": -184.4307180448346,
+    "curvature_change_pct": -668.6906568898302,
+    "curvature_ci_includes_zero": true,
+    "average_changed": true
+   },
+   "S3": {
+    "claim_peak_shift": -10.60153310916619,
+    "claim_changed": true,
+    "mean_peak_shift": -141.45329140560688,
+    "curvature_change_pct": -1506.0987099021752,
+    "curvature_ci_includes_zero": false,
+    "average_changed": true
+   }
+  },
+  "transfer_fail": [
+   1,
+   28
+  ]
+ },
+ "F3": {
+  "data": {
+   "n": 1342615,
+   "projects": 18618,
+   "countries": 157,
+   "top_country_share": 0.34700139409442493,
+   "top3_share": 0.605318187937826,
+   "top_countries": {
+    "United States of America": 319598,
+    "ocean": 127340,
+    "China": 110577,
+    "Canada": 32590,
+    "Germany": 31783,
+    "Australia": 27827
+   }
+  },
+  "S": {
+   "S0": {
+    "log_ratio_fl_ha": 0.3114305487397605,
+    "mean_free_living": 66.02615771947552,
+    "mean_host_associated": 48.35745720643065
+   },
+   "S1": {
+    "log_ratio_fl_ha": 0.1641194503957576,
+    "mean_free_living": 65.37668298723212,
+    "mean_host_associated": 55.4813104420848
+   },
+   "S2": {
+    "log_ratio_fl_ha": 0.4146545169741925,
+    "mean_free_living": 64.6678063607124,
+    "mean_host_associated": 42.71751303140934
+   },
+   "S3": {
+    "log_ratio_fl_ha": 0.2632729981510984,
+    "mean_free_living": 60.68162472623735,
+    "mean_host_associated": 46.63577410587216
+   }
+  },
+  "decisions": {
+   "S1": {
+    "log_ratio": 0.1641194503957576,
+    "change_pct": -47.30142850151155,
+    "sign_flip": false,
+    "ci_includes_zero": false,
+    "claim_changed": false
+   },
+   "S2": {
+    "log_ratio": 0.4146545169741925,
+    "change_pct": 33.14510045727358,
+    "sign_flip": false,
+    "ci_includes_zero": false,
+    "claim_changed": false
+   },
+   "S3": {
+    "log_ratio": 0.2632729981510984,
+    "change_pct": -15.463335495999724,
+    "sign_flip": false,
+    "ci_includes_zero": false,
+    "claim_changed": false
+   }
+  },
+  "transfer_fail": [
+   0,
+   87
+  ]
+ }
+}

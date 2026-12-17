@@ -1,0 +1,4 @@
+ma5000 F9 S0 {'slope': -0.0759618999995911, 'ci': [-0.2503590739737382, 0.0924183423607053], 'significant': False} S3 {'slope': -0.24485651353076934, 'ci': [-0.35105745281876877, -0.14320135705728332], 'significant': True} mixed {'slope': -0.08508332919293876, 'ci': [-0.0962854113315961, -0.07388124705428142], 'significant': True}
+  drop-one-country changes S0 significance: []
+  classes: {}
+  transfer: {'F5': (0, 48, False), 'F10': (0, 6, False), 'F9': (0, 13, False)}

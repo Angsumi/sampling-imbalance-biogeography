@@ -79,7 +79,7 @@ def weights(g, scheme, k=None):
     if scheme == "S0":
         return kk
     if scheme == "S1":
-        return (kk > 0) / np.bincount(p)[p]
+        return kk / np.bincount(p)[p]
     key = g["country"] if scheme == "S2" else g["cell"]
     tot = np.bincount(key, weights=kk)
     with np.errstate(divide="ignore", invalid="ignore"):

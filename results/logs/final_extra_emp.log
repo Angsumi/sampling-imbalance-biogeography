@@ -1,0 +1,6 @@
+/home/angsuman/extra_spac/META/metagenomics-meta-analysis/N1_sampling_imbalance/.venv/lib/python3.12/site-packages/statsmodels/base/model.py:589: SingularMatrixWarning: Random effects covariance is singular
+  return -self.score(params, *args) / nobs
+emp F9 S0 {'slope': 0.12426018197238638, 'ci': [-0.31986756250846815, 0.2563776933057022], 'significant': False} S3 {'slope': -0.2562237925888152, 'ci': [-0.36181701463168187, -0.16669108682274203], 'significant': True} mixed {'slope': -0.2931645128458123, 'ci': [-0.3750489919579411, -0.21128003373368348], 'significant': True}
+  drop-one-country changes S0 significance: []
+  classes: {'c__Acidobacteria-6': (0.031, -0.03, False, 0.16, False), 'c__Acidobacteriia': (0.042, -1.006, True, -1.234, True), 'c__DA052': (0.018, -0.637, True, -1.012, True), 'c__Solibacteres': (0.021, -0.276, True, -0.226, True), 'c__[Chloracidobacteria]': (0.062, 0.902, True, 0.767, True)}
+  transfer: {'F5': (0, 14, False), 'F10': (0, 14, False), 'F9': (0, 5, False)}

@@ -1,18 +1,18 @@
 # Geographic sampling imbalance and microbial biogeography
 
-Manuscript, analysis code, protocol, supporting results and figures for a reanalysis of Earth Microbiome Project (EMP) and MicrobeAtlas data. The manuscript is a working draft; see `STATUS.md` for outstanding verification and submission details.
+Manuscript, analysis code, protocol, supporting results and figures for a reanalysis of Earth Microbiome Project (EMP) and MicrobeAtlas data. The manuscript is a working draft; see `docs/STATUS.md` for outstanding verification and submission details.
 
 ## Contents
 
-- `manuscript/`: manuscript draft, reference metadata, supplementary table and `submission/` drafts (title page, cover letter, declarations and checklist).
-- `N1_protocol.md`, `findings.md`, `novelty_check.md`: protocol and source checks.
+- `manuscript/`: **the manuscript** as `manuscript.md` (source), `manuscript.docx` and `manuscript.pdf` (figures, tables and references in place; rebuild with `manuscript/build.sh`), plus reference metadata, Supplementary Table S1 (CSV) and `submission/` drafts (title page, cover letter, declarations, checklist).
+- `docs/`: protocol (`N1_protocol.md`), verbatim source wording of the ten rules (`findings.md`), novelty check and project `STATUS.md`.
 - `analysis/`: data preparation, analyses and figure generation.
-- `results/`: recorded analysis outputs and manuscript figures.
-- `data/`: smaller metadata and Natural Earth boundaries. Large source data and generated caches are excluded from GitHub; the original local data are retained separately.
+- `results/`: recorded analysis outputs; `results/figures/` holds the manuscript figures; `results/logs/` the run logs.
+- `data/`: smaller metadata and Natural Earth boundaries. Large source data and generated caches sit in the same folders locally but are git-ignored.
 
 ## Data setup
 
-The original inputs were retrieved on 21 November 2026. Obtain EMP release 1 from <https://ftp.microbio.me/emp/release1/> and MicrobeAtlas MAPv3/MAPseq v1.2.6 from <https://microbeatlas.org/downloads/>. Sources and dataset selection are detailed in `N1_protocol.md`. Place the following files at the indicated paths (the MicrobeAtlas BIOM must be decompressed and renamed as shown):
+The original inputs were retrieved on 21 November 2026. Obtain EMP release 1 from <https://ftp.microbio.me/emp/release1/> and MicrobeAtlas MAPv3/MAPseq v1.2.6 from <https://microbeatlas.org/downloads/>. Sources and dataset selection are detailed in `docs/N1_protocol.md`. Place the following files at the indicated paths (the MicrobeAtlas BIOM must be decompressed and renamed as shown):
 
 ```text
 data/emp_release1/emp_deblur_90bp.qc_filtered.rare_5000.biom

@@ -1,0 +1,15 @@
+== MicrobeAtlas depth 5000: 1545275 samples
+   F8 done {'n': 15729, 'studies': 272, 'countries': 30}
+   F10 done {'n': 11145, 'studies': 85, 'countries': 30}
+   F9 done {'n': 16521, 'studies': 212, 'countries': 54}
+   F5 done {'n': 151151, 'studies': 2828, 'countries': 115}
+   F6 done {'n': 174536, 'studies': 10009, 'countries': 151}
+   F4 done {'n': 167317, 'studies': 5969, 'countries': 126}
+   F1 done {'n': 38516, 'studies': 554, 'countries': 75}
+   F2 done {'n': 49123, 'studies': 760, 'countries': 80}
+   F3 done {'n': 1244711, 'studies': 18102, 'countries': 157}
+   F7 done {'n': 1545125, 'studies': 23099, 'countries': 166}
+
+real	1m6.770s
+user	2m35.478s
+sys	0m5.112s
